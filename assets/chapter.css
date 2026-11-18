@@ -1,0 +1,181 @@
+:root {
+  color-scheme: light;
+  --ink: #16293d;
+  --muted: #415466;
+  --red: #9b2337;
+  --line: #d9e1e8;
+  --paper: #f6f8fa;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--red);
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 3px solid #176ea1;
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: white;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.container {
+  width: min(100% - 2rem, 66rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+
+.header-inner, nav, .feature-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.header-inner {
+  justify-content: space-between;
+  padding-block: 1rem;
+}
+
+.brand {
+  font-size: 1.17rem;
+  font-weight: 750;
+}
+
+.brand, nav a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand:hover, nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+main > section + section {
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+
+.feature {
+  padding: clamp(1.5rem, 6vw, 4.5rem);
+  border-top: 0.35rem solid var(--red);
+  border-radius: 0.75rem;
+  background: var(--ink);
+  color: white;
+}
+
+h1, h2 {
+  margin: 0;
+  line-height: 1.13;
+}
+
+h1 {
+  max-width: 17ch;
+  font-size: clamp(2rem, 6vw, 4.1rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+p {
+  max-width: 68ch;
+  margin: 1rem 0 0;
+  color: var(--muted);
+}
+
+.feature p {
+  color: #e1eaf2;
+  font-size: 1.12rem;
+}
+
+.feature-links {
+  margin-top: 1.5rem;
+}
+
+.feature-links a {
+  color: white;
+}
+
+.feature-links .primary-link {
+  padding: 0.65rem 1rem;
+  border-radius: 0.4rem;
+  color: var(--ink);
+  background: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.feature-links .primary-link:hover {
+  background: #e1eaf2;
+}
+
+.feature-links a:focus-visible {
+  outline-color: #9ad6ff;
+}
+
+.organizations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.7rem;
+  padding: 0;
+  margin: 1rem 0 0;
+  list-style: none;
+}
+
+.organizations li {
+  display: flex;
+}
+
+.organizations a {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: white;
+  color: var(--ink);
+}
+
+.organizations a:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-block: 1.25rem;
+}
