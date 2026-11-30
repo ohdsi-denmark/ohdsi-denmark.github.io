@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="OHDSI Denmark and the Danish OMOP Mapping Explorer for Danish health vocabularies.">
+  <meta name="description" content="OHDSI Denmark: community vocabulary mappings and ETL processes for Danish health data in the OMOP Common Data Model.">
   <title>OHDSI Denmark</title>
   <link rel="stylesheet" href="./assets/chapter.css">
 </head>
@@ -14,6 +14,7 @@
       <a class="brand" href="./">OHDSI Denmark</a>
       <nav aria-label="Main navigation">
         <a href="#explorer">Mapping Explorer</a>
+        <a href="#community-resources">Community ETL</a>
         <a href="#about">About</a>
         <a href="#organizations">Organizations</a>
       </nav>
@@ -27,6 +28,29 @@
       <div class="feature-links">
         <a class="primary-link" href="https://omop-mapping-review.tsagi-006.workers.dev/">Open the Mapping Explorer</a>
         <a href="https://github.com/ohdsi-denmark/danish_medical_vocabularies_to_OMOP">View mapping files on GitHub</a>
+      </div>
+    </section>
+
+    <section id="community-resources" aria-labelledby="community-resources-title">
+      <h2 id="community-resources-title">Community mappings and ETL for Danish health data</h2>
+      <p>Help build shared, community-curated ways to transform Danish health data into the OMOP Common Data Model. These complementary repositories bring together vocabulary mappings and source-specific extract, transform, and load (ETL) processes. Contributions, reviews, and practical experience are welcome.</p>
+      <div class="resource-grid">
+        <article class="resource-card">
+          <h3>Danish health registry ETL</h3>
+          <p>A foundation for a community-maintained ETL for Danish national health registry data, beginning with DNPR/LPR processes contributed from the ARISTOTELES project. It uses the shared Danish vocabulary repository as a versioned dependency.</p>
+          <p>Initial contribution for community review, with mapping gaps and validation work tracked in the repository.</p>
+          <a href="https://github.com/ohdsi-denmark/Health-Registry-to-OMOP-ETL">Explore the registry ETL</a>
+        </article>
+        <article class="resource-card">
+          <h3>RH intensive care ETL</h3>
+          <p>A complementary ETL for transforming data from a local intensive-care source system into OMOP. Its source schema differs from the national registry extracts used by the registry ETL.</p>
+          <a href="https://github.com/ohdsi-denmark/RH-ICU-OMOP-ETL">Explore the RH-ICU ETL</a>
+        </article>
+        <article class="resource-card">
+          <h3>Shared Danish vocabulary mappings</h3>
+          <p>Mappings from Danish clinical vocabularies to OMOP concepts, maintained separately so ETL projects can use and review them together. Use the Mapping Explorer above to inspect mappings and suggest corrections.</p>
+          <a href="https://github.com/ohdsi-denmark/danish_medical_vocabularies_to_OMOP">Explore the vocabulary mappings</a>
+        </article>
       </div>
     </section>
 
