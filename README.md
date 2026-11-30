@@ -1,2 +1,4 @@
-# ohdsi-denmark
-Public webpage of the organisation
+# Welcome to OHDSI Denmark
+This repository hosts the public webpage of the organisation
+
+Under Construction
